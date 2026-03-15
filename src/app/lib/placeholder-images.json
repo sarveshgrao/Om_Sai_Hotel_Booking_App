@@ -1,0 +1,41 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-shirdi",
+      "description": "Panoramic view of Shirdi Temple area",
+      "imageUrl": "https://picsum.photos/seed/shirdi1/1200/600",
+      "imageHint": "shirdi temple"
+    },
+    {
+      "id": "deluxe-room",
+      "description": "Elegant hotel room with traditional touches",
+      "imageUrl": "https://picsum.photos/seed/room1/800/600",
+      "imageHint": "hotel room"
+    },
+    {
+      "id": "suite-room",
+      "description": "Spacious suite with luxury amenities",
+      "imageUrl": "https://picsum.photos/seed/room2/800/600",
+      "imageHint": "luxury suite"
+    },
+    {
+      "id": "standard-room",
+      "description": "Clean and comfortable standard room",
+      "imageUrl": "https://picsum.photos/seed/room3/800/600",
+      "imageHint": "standard room"
+    },
+    {
+      "id": "shirdi-food",
+      "description": "Delicious local cuisine in Shirdi",
+      "imageUrl": "https://picsum.photos/seed/food1/600/400",
+      "imageHint": "indian food"
+    },
+    {
+      "id": "shirdi-spiritual",
+      "description": "Spiritual atmosphere in Shirdi",
+      "imageUrl": "https://picsum.photos/seed/spiritual/600/400",
+      "imageHint": "spiritual temple"
+    }
+  ]
+}
